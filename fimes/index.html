@@ -1,0 +1,41 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recomendador de Filmes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Recomendador de Filmes</h1>
+
+    <div class="filtros">
+      <select id="genero">
+        <option value="todos">Todos os gêneros</option>
+        <option value="Ação">Ação</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Terror">Terror</option>
+        <option value="Ficção">Ficção</option>
+        <option value="Drama">Drama</option>
+      </select>
+
+      <select id="ano">
+        <option value="todos">Todos os anos</option>
+        <option value="2024">2024</option>
+        <option value="2023">2023</option>
+        <option value="2025">2025</option>
+        <option value="2021">2021</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="container-filmes" id="listaFilmes"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
